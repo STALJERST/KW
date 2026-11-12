@@ -1,0 +1,8 @@
+{
+    email {$ACME_EMAIL:admin@example.com}
+}
+
+{$PUBLIC_DOMAIN:localhost} {
+    encode zstd gzip
+    reverse_proxy api:8000
+}

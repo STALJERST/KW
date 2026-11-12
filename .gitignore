@@ -1,0 +1,11 @@
+.env
+.certs/
+.token
+.venv/
+client/.venv/
+.pytest_cache/
+.coverage
+__pycache__/
+*.py[cod]
+*.xml
+*.iml
